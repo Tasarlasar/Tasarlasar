@@ -2,7 +2,7 @@
 
 Integrated M.Sc. in Data Science (5-year), Coimbatore Institute of Technology — currently 6th semester.
 
-I build machine-learning systems where the interesting part is what the evaluation honestly reveals: on-device scam/phishing detection whose deployment failure analysis drove the alert policy, a data-provenance-first smart-grid pipeline, and a from-scratch AI coding agent with a multi-role agent factory on top.
+I build systems that interest, challenge and intrigue me to push my boundaries through projects born out of self-interest, privacy and through various Hackathon me and my team have attended in the pursuit of Glory and Challenge. I throughly research, review and re-evaluate all my reasonings and iterate on them for any and all project I take part in, be it the projects here or many others I have contributed with my peers.
 
 **Interests:** agentic LLM systems · on-device / privacy-preserving ML · applied reinforcement learning · trustworthy evaluation methodology
 
