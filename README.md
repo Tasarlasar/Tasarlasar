@@ -14,9 +14,9 @@ I build systems that interest and challenge me, push my boundaries, and respect 
 |---|---|
 | [IntFile](https://github.com/Tasarlasar?tab=repositories) (in progress) | Fully local Android file manager with an on-device LLM assistant; no `INTERNET` permission, enforced at build time |
 | [ai-coding-agent](https://github.com/Tasarlasar/ai-coding-agent) | Terminal AI coding agent: hand-written loop, tool use, permission gate, context management, change log — 147 offline tests |
-| [sathya_shield](https://github.com/Tasarlasar/sathya_shield) | Multilingual scam & phishing detection with on-device inference (SIH 2026); evaluation-failure-driven policy design |
-| [Minnal_Murali](https://github.com/Tasarlasar/Minnal_Murali) | Smart-grid stress prediction across OPSD/PJM/NREL/Pecan Street data + PPO response planning |
-| [Thuranth](https://github.com/Tasarlasar/Thuranth) | Federated last-mile logistics consolidation on Hyperledger Fabric (Best Research Team, Codeathon 2.0) |
+| [sathya_shield](https://github.com/Tasarlasar/sathya_shield-scam-phishing-detection) | Multilingual scam & phishing detection with on-device inference (SIH 2026); evaluation-failure-driven policy design |
+| [Minnal_Murali](https://github.com/Tasarlasar/Minnal_Murali-smart-grid-ai) | Smart-grid stress prediction across OPSD/PJM/NREL/Pecan Street data + PPO response planning |
+| [Thuranth](https://github.com/Tasarlasar/Thuranth-federated-logistics) | Federated last-mile logistics consolidation on Hyperledger Fabric (Best Research Team, Codeathon 2.0) |
 | [FlowNLP](https://github.com/Tasarlasar/FlowNLP) | Desktop AI dictation: Whisper ASR + multi-stage NLP post-processing into app-ready text |
 
 ## Currently
